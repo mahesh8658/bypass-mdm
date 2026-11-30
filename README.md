@@ -63,11 +63,6 @@ Follow these steps to bypass MDM enrollment during a fresh macOS installation:
 curl -L https://raw.githubusercontent.com/assafdori/bypass-mdm/main/bypass-mdm-v2.sh -o bypass-mdm.sh && chmod +x ./bypass-mdm.sh && ./bypass-mdm.sh
 ```
 
-This is found from some other reference. You may delete if the below command doesn't work
-```
-curl -L https://raw.githubusercontent.com/yaschet/macos-mdm-freedom/main/scripts/mdm-freedom.sh -o mdm-freedom.sh && chmod +x mdm-freedom.sh && ./mdm-freedom.sh
-```
-
 **6.** **Volume Detection** - The script will automatically detect your volumes:
 
 - System Volume (e.g., "Macintosh HD", "MacOS", or your custom name)
